@@ -1,0 +1,14 @@
+G:\code\neo-assetmaker-dev-master\simulator\target\debug\deps\clang_sys-ff24e4544d03744b.d: C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/macros.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/common.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/dynamic.rs
+
+G:\code\neo-assetmaker-dev-master\simulator\target\debug\deps\libclang_sys-ff24e4544d03744b.rlib: C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/macros.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/common.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/dynamic.rs
+
+G:\code\neo-assetmaker-dev-master\simulator\target\debug\deps\libclang_sys-ff24e4544d03744b.rmeta: C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/macros.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/common.rs G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/dynamic.rs
+
+C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs:
+C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs:
+C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs:
+G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/macros.rs:
+G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/common.rs:
+G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\clang-sys-6f740f84d4af82ae\out/dynamic.rs:
+
+# env-dep:OUT_DIR=G:\\code\\neo-assetmaker-dev-master\\simulator\\target\\debug\\build\\clang-sys-6f740f84d4af82ae\\out

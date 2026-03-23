@@ -1,0 +1,262 @@
+    Blocking waiting for file lock on build directory
+  11.433260200s  INFO prepare_target{force=false package_id=arknights_pass_simulator v2.4.0 (G:\code\neo-assetmaker-dev-master\simulator) target="arknights_pass_simulator"}: cargo::core::compiler::fingerprint: fingerprint error for arknights_pass_simulator v2.4.0 (G:\code\neo-assetmaker-dev-master\simulator)/Check { test: false }/TargetInner { name: "arknights_pass_simulator", doc: true, ..: with_path("G:\\code\\neo-assetmaker-dev-master\\simulator\\src\\main.rs", Edition2021) }
+  11.433324800s  INFO prepare_target{force=false package_id=arknights_pass_simulator v2.4.0 (G:\code\neo-assetmaker-dev-master\simulator) target="arknights_pass_simulator"}: cargo::core::compiler::fingerprint:     err: failed to read `G:\code\neo-assetmaker-dev-master\simulator\target\debug\.fingerprint\arknights_pass_simulator-68bce4936f7f9663\bin-arknights_pass_simulator`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+  11.514564600s  INFO prepare_target{force=false package_id=ffmpeg-next v8.0.0 target="ffmpeg_next"}: cargo::core::compiler::fingerprint: fingerprint error for ffmpeg-next v8.0.0/Check { test: false }/TargetInner { ..: lib_target("ffmpeg_next", ["lib"], "C:\\Users\\31672\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\ffmpeg-next-8.0.0\\src\\lib.rs", Edition2015) }
+  11.514607200s  INFO prepare_target{force=false package_id=ffmpeg-next v8.0.0 target="ffmpeg_next"}: cargo::core::compiler::fingerprint:     err: failed to read `G:\code\neo-assetmaker-dev-master\simulator\target\debug\.fingerprint\ffmpeg-next-40e9c204b35cabdb\lib-ffmpeg_next`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_libgit2_prerelease
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: git_midx_writer_dump
+  18: git_filter_source_repo
+  19: git_midx_writer_dump
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+  11.515843500s  INFO prepare_target{force=false package_id=ffmpeg-next v8.0.0 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for ffmpeg-next v8.0.0/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\31672\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\ffmpeg-next-8.0.0\\build.rs", Edition2015) }
+  11.515864600s  INFO prepare_target{force=false package_id=ffmpeg-next v8.0.0 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `G:\code\neo-assetmaker-dev-master\simulator\target\debug\.fingerprint\ffmpeg-next-c6c52956b0bdd947\run-build-script-build-script-build`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+  11.516675200s  INFO prepare_target{force=false package_id=ffmpeg-sys-next v8.0.1 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for ffmpeg-sys-next v8.0.1/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\31672\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\ffmpeg-sys-next-8.0.1\\build.rs", Edition2015) }
+  11.516696800s  INFO prepare_target{force=false package_id=ffmpeg-sys-next v8.0.1 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `G:\code\neo-assetmaker-dev-master\simulator\target\debug\.fingerprint\ffmpeg-sys-next-f2b1589287b4414c\run-build-script-build-script-build`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+  11.524428400s  INFO prepare_target{force=false package_id=ffmpeg-sys-next v8.0.1 target="ffmpeg_sys_next"}: cargo::core::compiler::fingerprint: fingerprint error for ffmpeg-sys-next v8.0.1/Check { test: false }/TargetInner { doctest: false, ..: lib_target("ffmpeg_sys_next", ["lib"], "C:\\Users\\31672\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\ffmpeg-sys-next-8.0.1\\src\\lib.rs", Edition2015) }
+  11.524457900s  INFO prepare_target{force=false package_id=ffmpeg-sys-next v8.0.1 target="ffmpeg_sys_next"}: cargo::core::compiler::fingerprint:     err: failed to read `G:\code\neo-assetmaker-dev-master\simulator\target\debug\.fingerprint\ffmpeg-sys-next-aad3b8da7c70a4a3\lib-ffmpeg_sys_next`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+  11.533941900s  INFO prepare_target{force=false package_id=arknights_pass_simulator v2.4.0 (G:\code\neo-assetmaker-dev-master\simulator) target="arknights_pass_simulator"}: cargo::core::compiler::fingerprint: fingerprint error for arknights_pass_simulator v2.4.0 (G:\code\neo-assetmaker-dev-master\simulator)/Check { test: true }/TargetInner { name: "arknights_pass_simulator", doc: true, ..: with_path("G:\\code\\neo-assetmaker-dev-master\\simulator\\src\\main.rs", Edition2021) }
+  11.533972600s  INFO prepare_target{force=false package_id=arknights_pass_simulator v2.4.0 (G:\code\neo-assetmaker-dev-master\simulator) target="arknights_pass_simulator"}: cargo::core::compiler::fingerprint:     err: failed to read `G:\code\neo-assetmaker-dev-master\simulator\target\debug\.fingerprint\arknights_pass_simulator-d570504f04ec9fa5\test-bin-arknights_pass_simulator`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   Compiling ffmpeg-sys-next v8.0.1
+error: failed to run custom build command for `ffmpeg-sys-next v8.0.1`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `G:\code\neo-assetmaker-dev-master\simulator\target\debug\build\ffmpeg-sys-next-e77bb0bab211e6c4\build-script-build` (exit code: 101)
+  --- stdout
+  Could not find ffmpeg with vcpkg: Could not find Vcpkg tree: No vcpkg installation found. Set the VCPKG_ROOT environment variable or run 'vcpkg integrate install'
+  cargo:rerun-if-env-changed=LIBAVUTIL_NO_PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR
+
+  --- stderr
+
+  thread 'main' (24352) panicked at C:\Users\31672\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ffmpeg-sys-next-8.0.1\build.rs:1087:14:
+  called `Result::unwrap()` on an `Err` value: Could not run `PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 pkg-config --libs --cflags libavutil`
+  The pkg-config command could not be found.
+
+  Most likely, you need to install a pkg-config package for your OS.
+
+  If you've already installed it, ensure the pkg-config command is one of the
+  directories in the PATH environment variable.
+
+  If you did not expect this build to link to a pre-installed system library,
+  then check documentation of the ffmpeg-sys-next crate for an option to
+  build the library from source, or disable features or dependencies
+  that require pkg-config.
+  stack backtrace:
+     0: std::panicking::panic_handler
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:689
+     1: core::panicking::panic_fmt
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\panicking.rs:80
+     2: core::result::unwrap_failed
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\result.rs:1867
+     3: build_script_build::main
+     4: core::ops::function::FnOnce::call_once
+     5: std::ffi::os_str::OsStr::to_str
+     6: std::rt::lang_start
+     7: std::rt::lang_start_internal::closure$0
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\rt.rs:175
+     8: std::panicking::catch_unwind::do_call
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:581
+     9: std::panicking::catch_unwind
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:544
+    10: std::panic::catch_unwind
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panic.rs:359
+    11: std::rt::lang_start_internal
+               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\rt.rs:171
+    12: std::rt::lang_start
+    13: main
+    14: invoke_main
+               at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+    15: __scrt_common_main_seh
+               at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+    16: BaseThreadInitThunk
+    17: RtlUserThreadStart
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
