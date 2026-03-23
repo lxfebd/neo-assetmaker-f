@@ -1,0 +1,84 @@
+{
+    "app": {
+        "name": "明日方舟通行证素材制作器",
+        "title": "明日方舟通行证素材编辑器"
+    },
+    "settings": {
+        "title": "设置",
+        "app_settings": "应用设置",
+        "ui_settings": "界面设置",
+        "personal_settings": "个性化设置",
+        "video_settings": "视频与导出",
+        "network_settings": "网络设置",
+        "auto_upload": "自动上传",
+        "about": "关于",
+
+        "auto_update": "自动检查更新",
+        "auto_update_desc": "启动时自动检查新版本",
+        "update_freq": "更新检查频率",
+        "daily": "每天",
+        "weekly": "每周",
+        "monthly": "每月",
+
+        "theme": "主题",
+        "theme_default": "默认",
+        "theme_custom": "自定义图片",
+        "theme_color": "主题颜色",
+        "theme_color_desc": "选择自定义主题颜色",
+        "theme_image": "主题图片",
+        "theme_image_desc": "选择自定义背景图片",
+        "scale": "界面缩放",
+        "scale_desc": "调整界面字体大小，重启应用后生效",
+        "language": "语言",
+        "language_desc": "语言设置需要重启应用生效",
+
+        "temp_project": "启动时自动创建临时项目",
+        "welcome_dialog": "显示欢迎对话框",
+        "status_bar": "显示状态栏",
+        "auto_save": "自动保存项目",
+
+        "hw_accel": "预览硬件加速",
+        "hw_accel_desc": "使用 GPU 加速视频预览渲染，不影响导出",
+
+        "github_accel": "GitHub 加速",
+        "use_proxy": "使用代理",
+
+        "ssh_ip": "通行证SSH地址",
+        "ssh_port": "通行证SSH端口",
+        "ssh_user": "通行证SSH用户",
+        "ssh_password": "通行证SSH密码",
+        "ssh_upload_path": "通行证SSH上传路径",
+        "ssh_auto_restart": "上传完毕后自动重启通行证程序",
+
+        "shortcuts": "快捷键帮助",
+        "shortcuts_desc": "查看所有键盘快捷键",
+        "check_update": "检查更新",
+        "check_update_desc": "检查是否有新版本可用",
+        "open": "打开"
+    },
+    "remote": {
+        "title": "远程文件管理",
+        "current_path": "当前位置：",
+        "refresh": "刷新",
+        "parent_folder": "上一级",
+        "new_folder": "新建文件夹",
+        "rename": "重命名",
+        "delete": "删除",
+        "download": "下载",
+        "upload": "上传",
+        "drag_tip": "可以将文件直接拖拽到上方列表来上传到当前文件夹",
+        "no_task": "无任务",
+        "done": "完成"
+    },
+    "common": {
+        "confirm": "确认",
+        "cancel": "取消",
+        "save": "保存",
+        "error": "错误",
+        "success": "成功",
+        "warning": "警告",
+        "info": "信息",
+        "yes": "是",
+        "no": "否"
+    }
+}

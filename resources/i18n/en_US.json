@@ -1,0 +1,84 @@
+{
+    "app": {
+        "name": "Arknights Pass Material Maker",
+        "title": "Arknights Pass Material Editor"
+    },
+    "settings": {
+        "title": "Settings",
+        "app_settings": "Application Settings",
+        "ui_settings": "Interface Settings",
+        "personal_settings": "Personalization",
+        "video_settings": "Video & Export",
+        "network_settings": "Network Settings",
+        "auto_upload": "Auto Upload",
+        "about": "About",
+
+        "auto_update": "Auto Check for Updates",
+        "auto_update_desc": "Automatically check for new version on startup",
+        "update_freq": "Update Check Frequency",
+        "daily": "Daily",
+        "weekly": "Weekly",
+        "monthly": "Monthly",
+
+        "theme": "Theme",
+        "theme_default": "Default",
+        "theme_custom": "Custom Image",
+        "theme_color": "Theme Color",
+        "theme_color_desc": "Choose custom theme color",
+        "theme_image": "Theme Image",
+        "theme_image_desc": "Choose custom background image",
+        "scale": "Interface Scale",
+        "scale_desc": "Adjust interface font size, requires restart",
+        "language": "Language",
+        "language_desc": "Language change requires application restart",
+
+        "temp_project": "Create temp project on startup",
+        "welcome_dialog": "Show welcome dialog",
+        "status_bar": "Show status bar",
+        "auto_save": "Auto save project",
+
+        "hw_accel": "Preview Hardware Acceleration",
+        "hw_accel_desc": "Use GPU for video preview rendering, does not affect export",
+
+        "github_accel": "GitHub Acceleration",
+        "use_proxy": "Use Proxy",
+
+        "ssh_ip": "Pass SSH Address",
+        "ssh_port": "Pass SSH Port",
+        "ssh_user": "Pass SSH User",
+        "ssh_password": "Pass SSH Password",
+        "ssh_upload_path": "Pass SSH Upload Path",
+        "ssh_auto_restart": "Auto restart pass program after upload",
+
+        "shortcuts": "Keyboard Shortcuts",
+        "shortcuts_desc": "View all keyboard shortcuts",
+        "check_update": "Check for Updates",
+        "check_update_desc": "Check if a new version is available",
+        "open": "Open"
+    },
+    "remote": {
+        "title": "Remote File Manager",
+        "current_path": "Current location:",
+        "refresh": "Refresh",
+        "parent_folder": "Parent",
+        "new_folder": "New Folder",
+        "rename": "Rename",
+        "delete": "Delete",
+        "download": "Download",
+        "upload": "Upload",
+        "drag_tip": "Drag and drop files to the list above to upload to current folder",
+        "no_task": "No task",
+        "done": "Done"
+    },
+    "common": {
+        "confirm": "Confirm",
+        "cancel": "Cancel",
+        "save": "Save",
+        "error": "Error",
+        "success": "Success",
+        "warning": "Warning",
+        "info": "Info",
+        "yes": "Yes",
+        "no": "No"
+    }
+}
